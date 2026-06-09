@@ -19,14 +19,27 @@ With three or more windows the stack area splits into equal rows; the main row k
 ## Install
 
 ```sh
+brew install pkarpovich/apps/yashiki-layout-kakejiku
+```
+
+Or build from source:
+
+```sh
 cargo install --path .
 ```
 
-Make sure the binary is discoverable by yashiki, then select the layout:
+When installed via brew the binary lands next to yashiki itself, so no extra
+exec path setup is needed. For a cargo install, make sure the binary is
+discoverable by yashiki first:
 
 ```sh
 # ~/.config/yashiki/init
 yashiki add-exec-path --append "$HOME/.cargo/bin"
+```
+
+Then select the layout:
+
+```sh
 yashiki bind alt-v layout-set kakejiku
 ```
 
