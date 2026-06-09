@@ -1,0 +1,11 @@
+[package]
+name = "yashiki-layout-kakejiku"
+version = "0.1.0"
+edition = "2021"
+description = "Vertical scroll layout for yashiki: main row + stacked rows, made for portrait monitors"
+
+[dependencies]
+yashiki-ipc = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1.0"
